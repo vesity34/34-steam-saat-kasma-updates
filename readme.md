@@ -3,5 +3,5 @@
 </p>
 <h1 align="center">34 Steam Saat Kasma Updates</h1>
 <p align="center">
-  34 Steam Saat Kasma için otomatik güncelleme ve sürüm dağıtım deposu.
+  34 Steam Saat Kasma uygulaması için otomatik güncelleme ve sürüm dağıtım deposu.
 </p>
